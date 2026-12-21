@@ -31,7 +31,7 @@ Apri l'app, aggiungi la tua sorgente (Xtream Codes o M3U da URL/file) e inizia a
 L'app è gratuita. Se ti piace puoi offrirmi un caffè: [paypal.me/stu388](https://paypal.me/stu388) ♥
 
 ## Contatti
-[INSERIRE EMAIL DI CONTATTO]
+[macflyx1@gmail.com]
 
 ---
 
