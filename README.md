@@ -11,8 +11,8 @@ Supporta playlist M3U/M3U8 e Xtream Codes, guida TV, preferiti, "riprendi da dov
 
 Vai alla pagina **[Releases](../../releases/latest)** e scarica:
 
-- **PC (Windows):** `IPTV-Studio-Setup-x.y.z.exe`
-- **Android:** `iptv-studio-x.y.z.apk`
+- **PC (Windows):** `IPTV-Studio-Setup-1.0.0.exe`
+- **Android:** `iptv-studio-1.0.36.apk`
 
 ### Installazione su PC
 1. Scarica ed esegui il file `.exe`.
