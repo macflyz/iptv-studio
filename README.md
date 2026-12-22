@@ -43,7 +43,7 @@ It supports M3U/M3U8 playlists and Xtream Codes, TV guide, favorites, resume pla
 > **Important:** IPTV Studio is only a player. It includes no channels, movies or series and provides no subscription. It plays only the lists and accounts you enter yourself, so you must have the rights to use them.
 
 ### Download
-Go to **[Releases](../../releases/latest)** and download `IPTV-Studio-Setup-x.y.z.exe` (Windows) or `iptv-studio-x.y.z.apk` (Android).
+Go to **[Releases](../../releases/latest)** and download `IPTV-Studio-Setup-1.0.0.exe` (Windows) or `iptv-studio-1.0.36.apk` (Android).
 
 - **Windows:** if SmartScreen shows a warning, click **More info** then **Run anyway** (the app is not signed with a paid certificate).
 - **Android:** allow installing from this source when asked; if Play Protect warns you, choose **Install anyway**.
